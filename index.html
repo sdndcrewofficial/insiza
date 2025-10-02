@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insiza Junior Rural District Council - Official Site</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* --- PROFESSIONAL ZVIMBA RDC STYLE COPY --- */
+        
+        :root {
+            /* Corporate, Professional Color Palette */
+            --primary-color: #7b1e2c; /* Deep Maroon/Red (For Left Nav Bar/Accents) */
+            --secondary-color: #2c3e50; /* Charcoal Grey (For Hero Text Background) */
+            --accent-color: #ffc107; /* Prominent Gold/Yellow (For Contact Button/Highlights) */
+            --light-bg: #f8f9fa; 
+            --dark-text: #343a40;
+            --light-text: #fff;
+            --nav-link-color: #555;
+            --transition-speed: 0.3s;
+        }
+
+        body {
+            font-family: 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        /* --- Header/Navigation (Fixed to Top) --- */
+        .header-top {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            background-color: var(--light-text);
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+            padding-right: 20px;
+        }
+
+        .nav-logo-box {
+            background-color: var(--primary-color);
+            padding: 10px 30px;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-logo-box .council-logo {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        
+        .nav-logo-box span {
+            color: var(--light-text);
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            height: 100%;
+        }
+
+        .nav-links a {
+            color: var(--nav-link-color);
+            text-decoration: none;
+            padding: 5px 0;
+            font-size: 1.05em;
+            font-weight: 600;
+            position: relative;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary-color);
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+
+        .contact-btn {
+            background-color: var(--accent-color);
+            color: var(--dark-text);
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: opacity var(--transition-speed) ease;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Secondary Nav/Socials */
+        .secondary-nav {
+            background-color: var(--light-bg);
+            border-top: 1px solid #eee;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9em;
+        }
+
+        .secondary-links a {
+            margin-right: 20px;
+            color: var(--dark-text);
+            text-decoration: none;
+            transition: color var(--transition-speed);
+        }
+        .secondary-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .social-icons a {
+            color: var(--nav-link-color);
+            margin-left: 15px;
+            font-size: 1.1em;
+            transition: color var(--transition-speed);
+        }
+        .social-icons a:hover {
+            color: var(--primary-color);
+        }
+
+        /* --- Hero Section (Split Layout) --- */
+        .hero-section {
+            display: flex;
+            min-height: calc(100vh - 80px - 40px); /* Adjust for fixed header height */
+            margin-top: 120px; /* Space for fixed header */
+        }
+
+        .hero-text-block {
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+            padding: 60px 5%;
+            width: 45%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero-text-block h1 {
+            font-size: 3em;
+            margin: 0 0 20px 0;
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .hero-text-block h1 span {
+            color: var(--accent-color);
+            display: block;
+        }
+
+        .hero-text-block hr {
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+            margin: 10px 0 30px 0;
+        }
+
+        .hero-text-block p {
+            font-size: 1.15em;
+            max-width: 90%;
+        }
+
+        .hero-image-block {
+            width: 55%;
+            background: url('images/Blue\ and\ White\ Logo\ Modern\ Firm\ Logo.png') no-repeat center center/cover;
+            /* Placeholder Image - replace with actual image if possible */
+        }
+
+        /* --- Content Sections --- */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+            overflow: hidden;
+        }
+
+        .section {
+            padding: 50px 30px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+            background-color: var(--light-text);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.2em;
+            position: relative;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .section h2::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Card Styling (Reusing previous professional styles) */
+        .leadership-grid, .awareness-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        .leader-card, .awareness-card, .project-card {
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid var(--accent-color);
+            background: var(--light-bg);
+            transition: transform var(--transition-speed) ease;
+        }
+        .leader-card:hover, .awareness-card:hover, .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .leader-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--primary-color);
+        }
+        .leader-card h4 {
+            color: var(--primary-color);
+            margin: 0;
+            font-weight: 600;
+        }
+
+        /* Dark Section Style */
+        .dark-content-section {
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+        }
+        .dark-content-section h2 {
+            color: var(--accent-color);
+        }
+        .dark-content-section .awareness-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left-color: var(--accent-color);
+        }
+        .dark-content-section .awareness-card h3 {
+            color: var(--accent-color);
+        }
+        
+        /* Fun Zone (Similar to Awareness but visually distinct) */
+        .fun-section .fun-card {
+            background-color: #f0f0f0;
+            border-bottom: 4px solid var(--primary-color);
+            padding: 30px;
+            text-align: center;
+        }
+        .fun-section .fun-card h3 {
+            color: var(--primary-color);
+        }
+
+
+        /* Footer */
+        .footer {
+            background: var(--secondary-color);
+            color: #ccc;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9em;
+            border-top: 3px solid var(--primary-color);
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 900px) {
+            .nav-links, .secondary-nav {
+                display: none; /* Simplify nav on mobile */
+            }
+            .top-nav {
+                justify-content: center;
+            }
+            .nav-logo-box {
+                padding: 10px 20px;
+            }
+            .hero-section {
+                flex-direction: column;
+                margin-top: 80px;
+            }
+            .hero-text-block, .hero-image-block {
+                width: 100%;
+                min-height: 400px;
+            }
+            .hero-text-block {
+                padding: 40px 20px;
+            }
+            .hero-text-block h1 {
+                font-size: 2.5em;
+            }
+            .container {
+                padding: 20px 0;
+            }
+            .section {
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="top-nav">
+            <div class="nav-logo-box">
+                <img src="images/Blue and White Logo Modern Firm Logo.png" alt="Insiza Junior Council Logo" class="council-logo">
+                <span>Insiza J-RDC</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about-us">About Us</a>
+                <a href="#awareness-hub">Awareness Hub</a>
+                <a href="#projects">Projects</a>
+                <a href="#get-involved">Contact Us</a>
+                <a href="#fun-zone">Fun Zone</a>
+            </div>
+            <a href="#get-involved" class="contact-btn">Contact Us</a>
+        </div>
+        <div class="secondary-nav">
+            <div class="secondary-links">
+                <a href="#">Notices & Tenders</a>
+                <a href="#">Documents</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-section" id="home">
+        <div class="hero-text-block">
+            <h1>Insiza Junior Rural <span>District Council</span></h1>
+            <hr>
+            <p>IJRDC is the mandated youth-led body advocating for the development, rights, and voice of young people in the Insiza district. Our key focus areas include youth empowerment, skills development, and community accountability.</p>
+            <p style="margin-top: 15px;">Our Mission: To be the bridge between Insiza's youth and local governance structures, ensuring participatory and transparent development.</p>
+        </div>
+        <div class="hero-image-block">
+            </div>
+    </div>
+    <main class="container">
+
+        <section class="section" id="about-us">
+            <h2>Our Leadership: Driving Change</h2>
+            <div class="leadership-grid">
+                <div class="leader-card">
+                    <img src="images/Blue and White Logo Modern Firm Logo.png" alt="Her Worship the Mayoress, Nokukhanya Nkomo">
+                    <h3>Her Worship the Mayoress</h3>
+                    <h4>Nokukhanya Nkomo</h4>
+                    <p>The principal youth voice, guiding our strategic vision and mission.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="images/ceo hillary.jpg" alt="Chief Executive Officer, Hillary Mpofu">
+                    <h3>Chief Executive Officer</h3>
+                    <h4>Hillary Mpofu</h4>
+                    <p>Responsible for executive management and project implementation oversight.</p>
+                </div>
+                <div class="leader-card">
+                    <img src="images/council developing logo.jpg" alt="Deputy Mayoress, Nokuthaba Mpofu">
+                    <h3>Deputy Mayoress</h3>
+                    <h4>Nokuthaba Mpofu</h4>
+                    <p>Provides critical support, ensuring effective execution of council initiatives.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section dark-content-section" id="awareness-hub">
+            <h2>Youth Empowerment Focus Areas</h2>
+            <div class="awareness-grid">
+                <div class="awareness-card">
+                    <h3><i class="fas fa-briefcase"></i> Skills & Employment</h3>
+                    <p>Resources on vocational training, **CV best practices**, and entrepreneurship incubation support for young local business owners.</p>
+                </div>
+                <div class="awareness-card">
+                    <h3><i class="fas fa-heartbeat"></i> Health & Social Issues</h3>
+                    <p>Information on **sexual health**, prevention of **early marriage**, and resources for mental health support and counseling services.</p>
+                </div>
+                <div class="awareness-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Educational Outreach</h3>
+                    <p>Links to **scholarship applications**, free online learning platforms, and guidance to combat school dropout rates in the district.</p>
+                </div>
+                <div class="awareness-card">
+                    <h3><i class="fas fa-vial"></i> Substance Abuse Prevention</h3>
+                    <p>Targeted awareness campaigns and non-judgmental connections to local **rehabilitation and intervention centers**.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <h2>Key Development Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Current Initiatives</h3>
+                    <p>The **Insiza Skills Workshop Series** focusing on digital and financial literacy, currently enrolling participants across all wards.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Completed Projects</h3>
+                    <p>Success stories from the **Community Clean-Up Campaign** and the establishment of two new boreholes in remote areas.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Future Pipeline</h3>
+                    <p>Plans for a new **Youth Recreational Centre** and a formal **Youth Mentorship Program** launching next quarter.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section" id="fun-zone">
+            <h2>Community Engagement & Culture</h2>
+            <div class="fun-section">
+                <div class="fun-card">
+                    <h3><i class="fas fa-microphone-alt"></i> Talent Showcase</h3>
+                    <p>Submit your creative talents—singing, art, poetry—to be featured on our official channels and voted on by the community.</p>
+                </div>
+                <div class="fun-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Events Calendar</h3>
+                    <p>Check the latest schedules for youth sports leagues, cultural celebrations, and community development forums in Insiza.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section" id="get-involved">
+            <h2>Partner With Us / Share Your Ideas</h2>
+            <form class="contact-form" style="max-width: 600px; margin: auto;">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Full Name" required>
+                
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                
+                <label for="message">Your Message or Idea</label>
+                <textarea id="message" name="message" rows="6" placeholder="How can the Junior Council serve you or what development idea do you have?" required></textarea>
+                
+                <button type="submit" class="contact-btn" style="background-color: var(--primary-color); color: var(--light-text); width: 100%; margin-top: 20px;">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Insiza Junior Rural District Council &bull; Advancing Youth Development &bull; &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
